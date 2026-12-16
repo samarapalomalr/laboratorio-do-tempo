@@ -9,7 +9,7 @@
 
 ![Laboratório do Tempo](assets/og.jpg)
 
-**Demo:** _link da Vercel aqui_
+**Demo:** https://laboratorio-do-tempo-rf7d.vercel.app/
 
 O tempo não passa igual para todo mundo: velocidade e gravidade mudam o ritmo dos relógios. Este site deixa você **mexer nisso**. Escolha a velocidade de uma nave, a altura de um relógio, a órbita de um satélite ou a distância até um buraco negro e veja o que a relatividade prevê. Sempre que existe, a simulação aparece lado a lado com **a medição de verdade**.
 
